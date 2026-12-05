@@ -9,7 +9,21 @@ In September 2026 I started building software with Claude Code. I am not a caree
 **Open to remote roles** in strategy and finance, FP&A, financial modelling and finance automation.
 [LinkedIn](https://www.linkedin.com/in/cavivek-gupta)
 
-## Projects
+## Finance projects
+
+### [Order-to-cash tracker](https://github.com/cavivekgupta23-art/order-to-cash-tracker): receivables and collections on one page
+
+<a href="https://cavivekgupta23-art.github.io/order-to-cash-tracker/"><img src="https://raw.githubusercontent.com/cavivekgupta23-art/order-to-cash-tracker/main/docs/img/overview.png" width="720" alt="Order-to-cash tracker overview"></a>
+
+A receivables and workflow tracker for a B2B services company, built as a case study for a CFO's-office role. **[Open the live demo](https://cavivekgupta23-art.github.io/order-to-cash-tracker/)** (sample data).
+
+- Follows every order through nine steps, from signed order and NDA to invoice, customer query, revenue posting, due-date check and follow-up, with a live count at each step.
+- Ageing by customer, due against collected by month, an action queue with an owner and a date for every overdue invoice, and a full follow-up log.
+- Controls built in: no invoice before the NDA is signed, billing above order value is flagged, and revenue on a queried invoice is held back from posting.
+- Customers are rated good, slow or bad payers from written rules that finance can change without touching code.
+- Only raw records go in. Every figure on the page is calculated from them.
+
+JavaScript, D3.
 
 ### [The Survivor Bot](https://github.com/cavivekgupta23-art/survivor-trading-bot): a trading system built around risk
 
@@ -24,6 +38,8 @@ A rule-based crypto trading system for a 100 USDT account, with one job: survive
 - A live dashboard drawn as a house the bot walks around in, in 2D and 3D.
 
 Python, SQLite, Three.js, GitHub Actions. 450+ commits in the private repository.
+
+## Other builds
 
 ### [Ducks in Hiding](https://github.com/cavivekgupta23-art/ducks-in-hiding): an Android game, from empty folder to Google Play testing in three weeks
 
@@ -65,4 +81,4 @@ Python, pandas, YouTube Data and Analytics APIs.
 
 | Finance | Tools | AI and automation |
 |---|---|---|
-| Financial modelling (DCF, comparables, LBO), valuation, investor reporting and MIS, budgeting and forecasting, costing, audit and tax | Advanced Excel and VBA, Power BI, Git and GitHub, Tally, SAP | Claude Code, multi-agent workflows, test-driven specification, data collection and analysis pipelines |
+| Financial modelling (DCF, comparables, LBO), valuation, investor reporting and MIS, order-to-cash and receivables, budgeting and forecasting, costing, audit and tax | Advanced Excel and VBA, Power BI, Git and GitHub, Tally, SAP | Claude Code, multi-agent workflows, test-driven specification, data collection and analysis pipelines |
