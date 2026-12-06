@@ -39,6 +39,16 @@ A rule-based crypto trading system for a 100 USDT account, with one job: survive
 
 Python, SQLite, Three.js, GitHub Actions. 450+ commits in the private repository.
 
+### [Zukunft Trading](https://github.com/cavivekgupta23-art/zukunft-trading): a trading tool that backtests live before every trade
+
+An automated Binance Futures trading tool that I built in November 2026. A client connects a trade-only API key and the tool trades on their behalf.
+
+- **Live backtest on every trade.** Most bots apply one preset strategy all the time. This tool backtests its library of about 23 strategies at the moment of each trade, for each client, ranks them and uses the best one.
+- Strict capital-preservation rules and trade rules for specific market movements sit above the ranking, so "no trade" is an allowed answer.
+- Client funds stay in the client's own Binance account, with withdrawals disabled on the API key.
+
+[zukunfttrading.com](https://www.zukunfttrading.com/). No promise of profit or loss.
+
 ## Other builds
 
 ### [Ducks in Hiding](https://github.com/cavivekgupta23-art/ducks-in-hiding): an Android game, from empty folder to Google Play testing in three weeks
