@@ -25,6 +25,16 @@ A receivables and workflow tracker for a B2B services company, built as a case s
 
 JavaScript, D3.
 
+### [Zukunft Trading](https://www.zukunfttrading.com/): a trading tool that backtests live before every trade
+
+**[zukunfttrading.com](https://www.zukunfttrading.com/)**: an automated Binance Futures trading tool that I built in November 2026. A client connects a trade-only API key and the tool trades on their behalf.
+
+- **Live backtest on every trade.** Most bots apply one preset strategy all the time. This tool backtests its library of about 23 strategies at the moment of each trade, for each client, ranks them and uses the best one.
+- Strict capital-preservation rules and trade rules for specific market movements sit above the ranking, so "no trade" is an allowed answer.
+- Client funds stay in the client's own Binance account, with withdrawals disabled on the API key.
+
+[Design write-up](https://github.com/cavivekgupta23-art/zukunft-trading). No promise of profit or loss.
+
 ### [The Survivor Bot](https://github.com/cavivekgupta23-art/survivor-trading-bot): a trading system built around risk
 
 <a href="https://github.com/cavivekgupta23-art/survivor-trading-bot"><img src="https://raw.githubusercontent.com/cavivekgupta23-art/survivor-trading-bot/main/docs/img/dashboard.png" width="720" alt="The Survivor Bot dashboard in paper mode"></a>
@@ -39,17 +49,15 @@ A rule-based crypto trading system for a 100 USDT account, with one job: survive
 
 Python, SQLite, Three.js, GitHub Actions. 450+ commits in the private repository.
 
-### [Zukunft Trading](https://github.com/cavivekgupta23-art/zukunft-trading): a trading tool that backtests live before every trade
-
-An automated Binance Futures trading tool that I built in November 2026. A client connects a trade-only API key and the tool trades on their behalf.
-
-- **Live backtest on every trade.** Most bots apply one preset strategy all the time. This tool backtests its library of about 23 strategies at the moment of each trade, for each client, ranks them and uses the best one.
-- Strict capital-preservation rules and trade rules for specific market movements sit above the ranking, so "no trade" is an allowed answer.
-- Client funds stay in the client's own Binance account, with withdrawals disabled on the API key.
-
-[zukunfttrading.com](https://www.zukunfttrading.com/). No promise of profit or loss.
-
 ## Other builds
+
+### [Candle Run](https://github.com/cavivekgupta23-art/candle-run): the Bitcoin chart as a platform game
+
+<a href="https://candle-run-8rz.pages.dev"><img src="https://raw.githubusercontent.com/cavivekgupta23-art/candle-run/main/docs/preview.jpg" width="360" alt="Candle Run"></a>
+
+A free browser game where the level is the real Bitcoin daily chart: candle bodies are platforms, wicks are spikes, and real news events pause the run and light up the candles they moved. **[Play it](https://candle-run-8rz.pages.dev)** (works on phones).
+
+Three.js, Cloudflare Pages.
 
 ### [Ducks in Hiding](https://github.com/cavivekgupta23-art/ducks-in-hiding): an Android game, from empty folder to Google Play testing in three weeks
 
@@ -62,23 +70,6 @@ A hidden-object game: ten ducks hide in every photo.
 - A photo pipeline that takes only public-domain and CC0 pictures and records the source of each one.
 
 TypeScript, Vite, Capacitor, AdMob, Google Play Billing.
-
-### [Candle Run](https://github.com/cavivekgupta23-art/candle-run): the Bitcoin chart as a platform game
-
-<a href="https://candle-run-8rz.pages.dev"><img src="https://raw.githubusercontent.com/cavivekgupta23-art/candle-run/main/docs/preview.jpg" width="360" alt="Candle Run"></a>
-
-A free browser game where the level is the real Bitcoin daily chart: candle bodies are platforms, wicks are spikes, and real news events pause the run and light up the candles they moved. **[Play it](https://candle-run-8rz.pages.dev)** (works on phones).
-
-Three.js, Cloudflare Pages.
-
-### [Creator content audit](https://github.com/cavivekgupta23-art/creator-content-audit): analytics that admits what it cannot know
-
-A data audit of a small channel's first 55 YouTube Shorts and 48 Instagram reels.
-
-- Every finding carries a confidence label, and an independent verifier re-derived the headline numbers before a finding could be called checked.
-- It found that YouTube and Instagram reward opposite topics for the same video (34 matched pairs), and that the pipeline's own pre-publish quality score predicted nothing.
-
-Python, pandas, YouTube Data and Analytics APIs.
 
 ## How I work
 
